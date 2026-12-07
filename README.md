@@ -18,10 +18,10 @@ TypeScript, Python, Next.js, SQL.
 
 ## Public repositories
 
-Most of my engineering work is in private repositories. The six below are new public reference
-implementations, notes and a playbook on problems I have worked on there. They were implemented
-with AI coding agents (Claude Code), share no code or data with any private system, and each
-README states what is checked and what is not.
+Most of my engineering work is in private repositories. The seven below are independent public
+reference implementations, notes and playbooks on problems I have worked on there. They are
+non-production projects created with AI assistance. They share no code or data with any private
+system, and each README states what is checked and what is not.
 
 | Repository | What it demonstrates | Stack |
 | --- | --- | --- |
@@ -31,6 +31,7 @@ README states what is checked and what is not.
 | [evidence-gate](https://github.com/Donovanfitch-dev/evidence-gate) | Release readiness decided from evidence, with three verdicts: GO, NO_GO, UNDETERMINED | TypeScript |
 | [llm-routing-gateway](https://github.com/Donovanfitch-dev/llm-routing-gateway) | Policy-based model routing with explained decisions, fallbacks and replay testing | TypeScript |
 | [claude-execution-playbook](https://github.com/Donovanfitch-dev/claude-execution-playbook) | Decision guides and prompt templates for running coding tasks with Claude: model and effort choice, subagents versus workflows, scope and release boundaries, verification. Unofficial; not affiliated with Anthropic | Markdown, Python |
+| [codex-execution-playbook](https://github.com/Donovanfitch-dev/codex-execution-playbook) | Decision guides and prompt templates for governed Codex execution covering model and reasoning effort, sandbox and approvals, scope and release boundaries, and verification. Unofficial and unaffiliated with OpenAI. | Markdown, Python |
 
 ## Working principles
 
