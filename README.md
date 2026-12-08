@@ -18,13 +18,14 @@ TypeScript, Python, Next.js, SQL.
 
 ## Public repositories
 
-Most of my engineering work is in private repositories. The seven below are independent public
-reference implementations, notes and playbooks on problems I have worked on there. They are
+Most of my engineering work is in private repositories. The eight below are independent public
+reference implementations, notes and playbooks. They are
 non-production projects created with AI assistance. They share no code or data with any private
 system, and each README states what is checked and what is not.
 
 | Repository | What it demonstrates | Stack |
 | --- | --- | --- |
+| [GTM Intelligence Engine](https://github.com/Donovanfitch-dev/gtm-intelligence-engine) | Resolves company identities, validates buying evidence and binds approval to a synthetic CRM note in local SQLite | Python, SQLite |
 | [governed-agent-systems](https://github.com/Donovanfitch-dev/governed-agent-systems) | Design notes and a failure-mode checklist for agents that are allowed to act | Markdown |
 | [agent-task-runtime](https://github.com/Donovanfitch-dev/agent-task-runtime) | Lease-based task runtime with fencing tokens, checkpoints and a transactional outbox | Python, SQLite |
 | [agent-approval-console](https://github.com/Donovanfitch-dev/agent-approval-console) | Approval gate for agent-proposed actions: risk policy, idempotent execution, hash-chained audit log | Next.js, TypeScript |
